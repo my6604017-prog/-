@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600&family=Noto+Sans+Arabic:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Amiri", serif;
+  --font-sans: "Noto Sans Arabic", "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-brand-primary: #1e3a2a; /* Deep Islamic Green */
+  --color-brand-secondary: #c5a059; /* Gold accent */
+  --color-brand-bg: #fdfbf7; /* Warm cream */
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-gray-900 font-sans;
+    direction: rtl;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.islamic-pattern {
+  background-color: #fdfbf7;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l-2.07 6.37L21.56 1.46l2.07 6.37-6.37-2.07 4.91 4.91-6.37-2.07 2.07 6.37L11.49 11.49l6.37 2.07-2.07 6.37 6.37-2.07-4.91 4.91 6.37 2.07-2.07 6.37-6.37-2.07 4.91 4.91L30 60l-2.07-6.37-6.37-2.07 4.91-4.91-6.37 2.07 2.07-6.37L11.49 48.51l6.37-2.07-2.07-6.37 6.37 2.07-4.91-4.91 6.37-2.07-2.07-6.37-6.37 2.07 4.91-4.91L0 30l6.37 2.07L1.46 38.44l6.37-2.07-2.07 6.37 4.91-4.91-2.07 6.37 6.37-2.07L11.49 48.51l2.07-6.37 6.37 2.07-2.07 6.37 4.91-4.91 2.07 6.37 6.37-2.07-2.07 6.37 4.91-4.91L30 30l2.07 6.37 6.37 2.07-4.91 4.91 6.37-2.07-2.07 6.37 6.37-2.07-4.91 4.91 2.07 6.37 6.37-2.07 6.37 2.07-4.91 4.91L60 30l-6.37-2.07 4.91-4.91L60 30l-6.37 2.07 4.91 4.91z' fill='%231e3a2a' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
